@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#F6F7F8"/>
+  <ellipse cx="200" cy="248" rx="136" ry="18" fill="#CBD5E1" fill-opacity="0.6"/>
+  <!-- Bamboo Tray -->
+  <rect x="64" y="198" width="272" height="44" rx="14" fill="#D97706" fill-opacity="0.85" stroke="#92400E" stroke-width="2.5"/>
+  <rect x="76" y="192" width="248" height="16" rx="6" fill="#F59E0B" fill-opacity="0.55" stroke="#92400E" stroke-width="2"/>
+  <!-- Left Ceramic Bowl -->
+  <path d="M88 150 H156 L148 192 C146 198 138 202 122 202 C106 202 98 198 96 192 Z" fill="#FFFFFF" stroke="#334155" stroke-width="2.2"/>
+  <ellipse cx="122" cy="150" rx="34" ry="8" fill="#E2E8F0" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="122" cy="150" rx="26" ry="5" fill="#0F766E" fill-opacity="0.18"/>
+  <!-- Center Tall Bowl -->
+  <path d="M162 128 H238 L228 192 C225 198 216 202 200 202 C184 202 175 198 172 192 Z" fill="#FAF7F2" stroke="#334155" stroke-width="2.2"/>
+  <ellipse cx="200" cy="128" rx="38" ry="9" fill="#F1F5F9" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="200" cy="128" rx="30" ry="6" fill="#0F766E" fill-opacity="0.25"/>
+  <!-- Right Ceramic Bowl -->
+  <path d="M244 150 H312 L304 192 C302 198 294 202 278 202 C262 202 254 198 252 192 Z" fill="#FFFFFF" stroke="#334155" stroke-width="2.2"/>
+  <ellipse cx="278" cy="150" rx="34" ry="8" fill="#E2E8F0" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="278" cy="150" rx="26" ry="5" fill="#0F766E" fill-opacity="0.18"/>
+</svg>
